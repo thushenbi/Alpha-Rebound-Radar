@@ -1,0 +1,15 @@
+# Bytecode
+__pycache__/
+*.pyc
+
+# Data cache (pulled from network at runtime)
+data/cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+.venv/
+venv/
+.pytest_cache/
